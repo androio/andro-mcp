@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.androio/andro-mcp",
+  "name": "io.github.tkachenko/andro-mcp",
   "title": "Andro.io - Android App Catalog",
   "description": "Read-only search and analysis of the Google Play Android app catalog: apps, categories, developers.",
   "version": "1.0.0",
