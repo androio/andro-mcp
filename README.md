@@ -1,5 +1,7 @@
 # Andro.io MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-androio-andro-mcp-972c834d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-androio-andro-mcp-972c834d)
+
 <img src="logo.png" alt="Andro.io" width="96" align="right">
 
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that lets AI assistants **search and analyse the Android (Google Play) app catalog** of [Andro.io](https://andro.io): find apps, read full app details, browse category top charts, and rank developers.
